@@ -65,7 +65,9 @@ def test_fetch_live_ats_vacancies_honest_nulls():
     mock_gh = {
         "jobs": [
             {
-                "title": "Lead Cloud Data Engineer",
+                # Not "Lead ...": role_guard intentionally excludes
+                # seniority titles (lead/senior/staff) for this profile.
+                "title": "Cloud Data Engineer",
                 "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/99901",
                 "location": {"name": "Remote"},
                 "content": "<p>Real JD from Greenhouse</p>",
